@@ -47,19 +47,35 @@ Not ready to sponsor? Reproducible bug reports, documentation improvements, and 
 
 ### Supported by
 
-<a href="https://www.navicat.com">
-  <img src="gallery/navicat.png" alt="Navicat" width="240">
-</a>
-
-<p>
-  <a href="https://www.unipile.com/communication-api/messaging-api/whatsapp-api/?utm_source=partner&utm_medium=referral&utm_campaign=gowa">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="gallery/unipile-logo-dark.png">
-      <img src="gallery/unipile-logo-light.png" alt="Unipile" width="140"
-           title="Unipile: fully hosted API to connect your users' WhatsApp, LinkedIn, email and calendar accounts. GDPR, SOC 2 Type II.">
-    </picture>
-  </a>
-</p>
+<table>
+  <thead>
+    <tr>
+      <th width="24%">Sponsor Name</th>
+      <th align="left">Description</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center">
+        <a href="https://www.navicat.com">
+          <img src="gallery/navicat.png" alt="Navicat" width="150">
+        </a>
+      </td>
+      <td><strong>Navicat Premium</strong> lets developers manage MySQL, PostgreSQL, MongoDB and other databases in one application.</td>
+    </tr>
+    <tr>
+      <td align="center">
+        <a href="https://www.unipile.com/communication-api/messaging-api/whatsapp-api/?utm_source=partner&utm_medium=referral&utm_campaign=gowa">
+          <picture>
+            <source media="(prefers-color-scheme: dark)" srcset="gallery/unipile-logo-dark.png">
+            <img src="gallery/unipile-logo-light.png" alt="Unipile" width="140">
+          </picture>
+        </a>
+      </td>
+      <td><strong>Sponsored by Unipile</strong>, the fully hosted option for developers: one API to connect your users' WhatsApp, LinkedIn, email and calendar accounts. Unipile handles auth, sessions and infrastructure for you. GDPR, SOC 2 Type II.</td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
