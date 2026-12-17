@@ -51,6 +51,16 @@ Not ready to sponsor? Reproducible bug reports, documentation improvements, and 
   <img src="gallery/navicat.png" alt="Navicat" width="240">
 </a>
 
+<p>
+  <a href="https://www.unipile.com/communication-api/messaging-api/whatsapp-api/?utm_source=partner&utm_medium=referral&utm_campaign=gowa">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="gallery/unipile-logo-dark.png">
+      <img src="gallery/unipile-logo-light.png" alt="Unipile" width="140"
+           title="Unipile: fully hosted API to connect your users' WhatsApp, LinkedIn, email and calendar accounts. GDPR, SOC 2 Type II.">
+    </picture>
+  </a>
+</p>
+
 ---
 
 ![release version](https://img.shields.io/github/v/release/aldinokemal/go-whatsapp-web-multidevice)
